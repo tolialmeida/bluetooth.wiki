@@ -1,6 +1,7 @@
 NRF51 dk configuration
 
-1. download: gcc-arm-none-eabi-4_9(compile),  nrf5 dk (examples and makefile to compile), nrfjprog (hex file to upload), Jlink from segger (upload to nrf51), the cuestion is nrfjprog need??????. I trie only with JlinkEXe but there are problem because is posible need a SXXX softdevice. To view a USB nRF5 there to be root/permised.
+1. download: gcc-arm-none-eabi-4_9(compile),  nrf5 dk (examples and makefile to compile), nrfjprog (hex file to upload), Jlink from segger (upload to nrf51), the cuestion is nrfjprog need??????. I trie only with JlinkEXe but there are problem because is posible need a SXXX softdevice. To view a USB nRF5 there to be root/permised.After that export $PATH every one: for example
+export PATH=$PATH:/home/toli/Escritorio/mergehex
 
 2. compile the example into p.ej s130/pca10028/armgcc/ do makefile : there are a dir _build and into it there is a name.hex.
 
