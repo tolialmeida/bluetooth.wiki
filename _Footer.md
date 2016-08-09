@@ -7,6 +7,7 @@ export PATH=$PATH:/home/toli/Escritorio/mergehex  (you can put this permanely fo
          s130/pca10028/armgcc/ make: this generate a name.hex into dir  _build 
 
 3.You need put into _build dir the softdevice that you need
+
 4. Go to _build and like root should do:
  * mergehex -m %SOFTDEVICE_NAME% %APP_NAME% -o %MERGE_NAME%
                 where Merge_name is name out, app_name is name.hex after the make 
@@ -14,6 +15,5 @@ export PATH=$PATH:/home/toli/Escritorio/mergehex  (you can put this permanely fo
  * nrfjprog --program %MERGE_NAME% --verify --chiperase -f NRF51
  * nrfjprog --rbp ALL -f NRF51
  * nrfjprog -r -f NRF51
-
 
 4. All this command can put into a script---> you only need execute a script
