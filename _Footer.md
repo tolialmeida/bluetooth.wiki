@@ -6,7 +6,7 @@ export PATH=$PATH:/home/toli/Escritorio/mergehex  (you can put this permanely fo
 2. Go to the example and Compile it p.ej:
          s130/pca10028/armgcc/ make: this generate a name.hex into dir  _build 
 
-3.You need put into _build dir the softdevice that you need
+3. You need put into _build dir the softdevice that you need
 
 4. Go to _build and like root should do:
  * mergehex -m %SOFTDEVICE_NAME% %APP_NAME% -o %MERGE_NAME%
